@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rakib | Portfolio</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-gray-900 text-gray-200 font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-gray-900/80 backdrop-blur-md shadow-lg z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
+        Rakib
+      </h1>
+      <ul class="flex space-x-6">
+        <li><a href="#about" class="hover:text-pink-400 transition">About</a></li>
+        <li><a href="#skills" class="hover:text-pink-400 transition">Skills</a></li>
+        <li><a href="#projects" class="hover:text-pink-400 transition">Projects</a></li>
+        <li><a href="#contact" class="hover:text-pink-400 transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="h-screen flex items-center justify-center text-center px-4">
+    <div>
+      <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+        Hi, I'm <span class="bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">Rakib</span>
+      </h2>
+      <p class="text-gray-400 text-lg md:text-xl max-w-xl mx-auto">
+        A passionate web developer learning full-stack, creating modern and responsive applications.
+      </p>
+      <a href="#projects" class="mt-6 inline-block px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full shadow-lg hover:scale-105 transition">
+        View My Work
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 max-w-4xl mx-auto px-4">
+    <h3 class="text-3xl font-bold mb-6 text-center">About Me</h3>
+    <p class="text-gray-400 text-lg leading-relaxed text-center">
+      I’m a B.Tech CSE student passionate about coding, full-stack development, and creating projects that make a difference.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-10 text-center">Skills</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Frontend -->
+        <div class="bg-gray-900 rounded-xl p-6 shadow-lg hover:shadow-purple-500/30 transition text-center">
+          <h4 class="text-xl font-semibold mb-4">Frontend</h4>
+          <p class="text-gray-400">HTML, CSS, Tailwind, React</p>
+        </div>
+        
+        <!-- Backend -->
+        <div class="bg-gray-900 rounded-xl p-6 shadow-lg hover:shadow-purple-500/30 transition text-center">
+          <h4 class="text-xl font-semibold mb-4">Backend</h4>
+          <p class="text-gray-400">Node.js, Express</p>
+        </div>
+        
+        <!-- Database -->
+        <div class="bg-gray-900 rounded-xl p-6 shadow-lg hover:shadow-purple-500/30 transition text-center">
+          <h4 class="text-xl font-semibold mb-4">Database</h4>
+          <p class="text-gray-400">MongoDB, MySQL</p>
+        </div>
+        
+        <!-- Tools -->
+        <div class="bg-gray-900 rounded-xl p-6 shadow-lg hover:shadow-purple-500/30 transition text-center">
+          <h4 class="text-xl font-semibold mb-4">Tools</h4>
+          <p class="text-gray-400">Git, VS Code</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-10 text-center">Projects</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 rounded-xl p-6 shadow-lg hover:shadow-pink-500/30 transition">
+          <h4 class="text-xl font-semibold mb-3">Expense Tracker</h4>
+          <p class="text-gray-400">A full-stack app to track expenses, built with Node.js, Express, MongoDB, and Tailwind.</p>
+        </div>
+        <div class="bg-gray-800 rounded-xl p-6 shadow-lg hover:shadow-pink-500/30 transition">
+          <h4 class="text-xl font-semibold mb-3">Movie Search App</h4>
+          <p class="text-gray-400">React-based movie search app with API integration and modern UI.</p>
+        </div>
+        <div class="bg-gray-800 rounded-xl p-6 shadow-lg hover:shadow-pink-500/30 transition">
+          <h4 class="text-xl font-semibold mb-3">Portfolio Website</h4>
+          <p class="text-gray-400">This website itself, made with HTML, TailwindCSS, and JS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <!-- Contact Section -->
+<section id="contact" class="py-16 bg-gray-900 text-center">
+  <h2 class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-600 mb-6">
+    Contact Me
+  </h2>
+  <p class="text-gray-300 mb-8">Feel free to reach out for collaborations or just a chat!</p>
+
+  <!-- Buttons -->
+  <div class="flex justify-center gap-6">
+    <!-- Contact Me -->
+    <a href="mailto:iamskrakib.2005@gmail.com"
+       class="px-6 py-3 rounded-lg font-semibold bg-gradient-to-r from-blue-500 to-purple-600 text-white shadow-lg hover:scale-105 transition">
+      Contact Me
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/iammRakib" target="_blank"
+       class="px-6 py-3 rounded-lg font-semibold bg-gradient-to-r from-blue-500 to-purple-600 text-white shadow-lg hover:scale-105 transition">
+      GitHub
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/skrakib007" target="_blank"
+       class="px-6 py-3 rounded-lg font-semibold bg-gradient-to-r from-blue-600 to-blue-800 text-white shadow-lg hover:scale-105 transition">
+      LinkedIn
+    </a>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-500 text-sm border-t border-gray-700">
+    © 2025 Rakib. All rights reserved.
+  </footer>
+
+</body>
+</html>
